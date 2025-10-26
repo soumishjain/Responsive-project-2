@@ -1,0 +1,423 @@
+@font-face {
+  font-family: flut;
+  src: url(./4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjIUvQ.woff2);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+a, button {
+  cursor: pointer;
+}
+
+.imp {
+  width: 100%;
+  font-family: flut;
+}
+.imp p {
+  background: linear-gradient(to right, rgb(86, 86, 255), rgb(102, 0, 255));
+  color: white;
+  font-size: 1rem;
+  padding: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+nav img {
+  padding: 1rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+
+section.view1 {
+  background: linear-gradient(rgb(235, 254, 255), rgba(195, 249, 253, 0.79));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section.view1 .section1 {
+  max-width: 1800px;
+  font-family: flut;
+  padding: 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+}
+section.view1 .section1 .top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 3rem;
+}
+section.view1 .section1 .top img {
+  width: 100%;
+}
+section.view1 .section1 .top h5 {
+  font-size: 3rem;
+  text-align: center;
+}
+section.view1 .section1 .bottom p {
+  font-size: 2rem;
+  text-align: center;
+}
+
+section.view2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section.view2 .section2 {
+  max-width: 1800px;
+  margin-top: 4rem;
+  font-family: flut;
+}
+section.view2 .section2 .cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1rem;
+}
+section.view2 .section2 .cards #card1, section.view2 .section2 .cards #card2, section.view2 .section2 .cards #card3 {
+  padding: 1rem;
+  padding-top: 2rem;
+  border-top: 0.3rem solid rgba(0, 0, 0, 0.129);
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+section.view2 .section2 .cards #card1 .top h4, section.view2 .section2 .cards #card2 .top h4, section.view2 .section2 .cards #card3 .top h4 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+section.view2 .section2 .cards #card1 .top p, section.view2 .section2 .cards #card2 .top p, section.view2 .section2 .cards #card3 .top p {
+  font-size: 1.2rem;
+  width: 80%;
+  color: rgba(0, 0, 0, 0.63);
+}
+section.view2 .section2 .cards #card1 .bottom, section.view2 .section2 .cards #card2 .bottom, section.view2 .section2 .cards #card3 .bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section.view2 .section2 .cards #card1 .bottom img, section.view2 .section2 .cards #card2 .bottom img, section.view2 .section2 .cards #card3 .bottom img {
+  width: 100%;
+}
+
+section.view3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section.view3 .section3 {
+  max-width: 1800px;
+  display: flex;
+  flex-direction: column;
+  font-family: flut;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+section.view3 .section3 .top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section.view3 .section3 .top img {
+  width: 100%;
+}
+section.view3 .section3 .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+section.view3 .section3 .bottom span {
+  color: rgba(0, 0, 0, 0.608);
+  font-weight: 500;
+}
+section.view3 .section3 .bottom h2 {
+  font-size: 3rem;
+  line-height: 2.5rem;
+}
+section.view3 .section3 .bottom p {
+  font-size: 1.2rem;
+  width: 90%;
+  color: rgba(0, 0, 0, 0.742);
+}
+section.view3 .section3 .bottom button {
+  width: -moz-fit-content;
+  width: fit-content;
+  padding: 0.8rem 2rem;
+  background-color: transparent;
+  outline: none;
+  color: royalblue;
+  border: 0.1rem solid royalblue;
+  border-radius: 4rem;
+  font-weight: 600;
+}
+
+section.view4 {
+  background: linear-gradient(rgb(52, 84, 177), rgb(50, 155, 220));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+section.view4 .section4 {
+  margin-top: 3rem;
+  max-width: 1800px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  padding: 3rem;
+  font-family: flut;
+  gap: 3rem;
+}
+section.view4 .section4 .top {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+section.view4 .section4 .top span {
+  font-weight: 600;
+}
+section.view4 .section4 .top h3 {
+  font-size: 3rem;
+}
+section.view4 .section4 .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+section.view4 .section4 .bottom .up, section.view4 .section4 .bottom .down {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+section.view4 .section4 .bottom .up #box1, section.view4 .section4 .bottom .up #box2, section.view4 .section4 .bottom .up #box3, section.view4 .section4 .bottom .up #box4, section.view4 .section4 .bottom .down #box1, section.view4 .section4 .bottom .down #box2, section.view4 .section4 .bottom .down #box3, section.view4 .section4 .bottom .down #box4 {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+section.view4 .section4 .bottom .up #box1 a, section.view4 .section4 .bottom .up #box2 a, section.view4 .section4 .bottom .up #box3 a, section.view4 .section4 .bottom .up #box4 a, section.view4 .section4 .bottom .down #box1 a, section.view4 .section4 .bottom .down #box2 a, section.view4 .section4 .bottom .down #box3 a, section.view4 .section4 .bottom .down #box4 a {
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+section.view4 .section4 .bottom .up #box1 p, section.view4 .section4 .bottom .up #box2 p, section.view4 .section4 .bottom .up #box3 p, section.view4 .section4 .bottom .up #box4 p, section.view4 .section4 .bottom .down #box1 p, section.view4 .section4 .bottom .down #box2 p, section.view4 .section4 .bottom .down #box3 p, section.view4 .section4 .bottom .down #box4 p {
+  font-size: 1.1rem;
+}
+section.view4 .section4 .bottom .up .icon i, section.view4 .section4 .bottom .down .icon i {
+  color: rgba(255, 255, 255, 0.604);
+  border-radius: 20rem;
+  padding: 1rem;
+  font-size: 1.5rem;
+  background-color: rgb(42, 61, 174);
+}
+
+section.view5 {
+  font-family: flut;
+  padding-top: 2rem;
+  background: rgba(0, 0, 0, 0.097);
+}
+section.view5 h4 {
+  margin: 0 auto;
+  max-width: 1800px;
+  width: 100%;
+  font-size: 3rem;
+  padding-left: 20px;
+  padding-bottom: 2rem;
+}
+section.view5 .cards {
+  margin: 0 auto;
+  max-width: 1800px;
+  width: 100%;
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  gap: 2rem;
+  scrollbar-color: rgb(42, 232, 223) transparent;
+  scroll-margin-top: 4rem;
+  padding-bottom: 5rem;
+}
+section.view5 .cards::before {
+  content: "";
+}
+section.view5 .cards::after {
+  content: "";
+  flex: 0 0 10px;
+}
+section.view5 .cards #card1, section.view5 .cards #card2, section.view5 .cards #card3, section.view5 .cards #card4 {
+  width: 30rem;
+  flex-shrink: 0;
+}
+section.view5 .cards #card1 img, section.view5 .cards #card2 img, section.view5 .cards #card3 img, section.view5 .cards #card4 img {
+  width: 100%;
+}
+section.view5 .cards #card1 .text, section.view5 .cards #card2 .text, section.view5 .cards #card3 .text, section.view5 .cards #card4 .text {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+section.view5 .cards #card1 .text h5, section.view5 .cards #card2 .text h5, section.view5 .cards #card3 .text h5, section.view5 .cards #card4 .text h5 {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+section.view5 .cards #card1 .text p, section.view5 .cards #card2 .text p, section.view5 .cards #card3 .text p, section.view5 .cards #card4 .text p {
+  font-size: 1.1rem;
+  color: rgba(0, 0, 0, 0.501);
+}
+
+section.view6 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+section.view6 .section6 {
+  max-width: 1800px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+section.view6 .section6 .box {
+  background-color: rgb(19, 19, 149);
+  border-radius: 2rem;
+  display: flex;
+  padding: 5rem;
+  margin: 2rem;
+  color: white;
+  font-family: flut;
+  width: 80%;
+  margin-top: 5rem;
+}
+section.view6 .section6 .box .text {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+section.view6 .section6 .box .text h3 {
+  font-size: 4rem;
+}
+section.view6 .section6 .box .text p {
+  font-size: 1.3rem;
+}
+section.view6 .section6 .box .text .buttons {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+section.view6 .section6 .box .text .buttons button:first-child {
+  padding: 0.8rem 1.8rem;
+  color: royalblue;
+  font-weight: 700;
+  border: none;
+  background-color: white;
+  border-radius: 3rem;
+}
+section.view6 .section6 .box .text .buttons button:nth-child(2n) {
+  background-color: transparent;
+  color: white;
+  border: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+section.view7 {
+  height: 20rem;
+}
+
+@media (min-width: 1000px) {
+  section.view1 .section1 {
+    gap: 5rem;
+  }
+  section.view1 .section1 .top {
+    flex-direction: row-reverse;
+  }
+  section.view1 .section1 .top img {
+    width: 40%;
+  }
+  section.view1 .section1 .top h5 {
+    font-size: 4rem;
+    text-align: left;
+    width: 40%;
+  }
+  section.view1 .section1 .bottom {
+    width: 60%;
+    padding-bottom: 3rem;
+  }
+  section.view1 .section1 .bottom p {
+    font-size: 2rem;
+  }
+  section.view2 .section2 .cards {
+    flex-direction: row;
+    gap: 2.5rem;
+    justify-content: center;
+  }
+  section.view2 .section2 #card1, section.view2 .section2 #card2, section.view2 .section2 #card3 {
+    width: 27%;
+  }
+  section.view3 .section3 {
+    flex-direction: row-reverse;
+    justify-content: center;
+  }
+  section.view3 .section3 .top {
+    width: 35%;
+  }
+  section.view3 .section3 .bottom {
+    padding-left: 2.5rem;
+    width: 50%;
+    gap: 3rem;
+  }
+  section.view3 .section3 .bottom span {
+    font-size: 2rem;
+  }
+  section.view3 .section3 .bottom h2 {
+    width: 70%;
+    font-size: 4rem;
+    line-height: 3.7rem;
+  }
+  section.view3 .section3 .bottom p {
+    font-size: 2rem;
+  }
+  section.view3 .section3 .bottom button {
+    font-size: 1.5rem;
+  }
+  section.view4 .section4 {
+    padding: 6rem;
+    gap: 4rem;
+  }
+  section.view4 .section4 .bottom .up, section.view4 .section4 .bottom .down {
+    flex-direction: row;
+  }
+  section.view4 .section4 .bottom .up #box1, section.view4 .section4 .bottom .up #box2, section.view4 .section4 .bottom .up #box3, section.view4 .section4 .bottom .up #box4, section.view4 .section4 .bottom .down #box1, section.view4 .section4 .bottom .down #box2, section.view4 .section4 .bottom .down #box3, section.view4 .section4 .bottom .down #box4 {
+    width: 50%;
+  }
+  section.view5 h4 {
+    padding-left: 120px;
+  }
+  section.view5 .cards::before {
+    content: "";
+    flex: 0 0 80px;
+  }
+  section.view5 .cards::after {
+    content: "";
+    flex: 0 0 80px;
+  }
+}/*# sourceMappingURL=style.css.map */
